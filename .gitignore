@@ -1,0 +1,12 @@
+# Environment / secrets
+.env
+
+# Personal weight data (not for the public repo)
+weight_data.csv
+Daily_Weight_Record.xlsx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
